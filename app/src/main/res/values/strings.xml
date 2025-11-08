@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Italian Alphabets AI</string>
+    <string name="app_title">L\'Alfabeto Italiano AI</string>
+    <string name="home">Home</string>
+    <string name="alphabet">Alphabet</string>
+    <string name="accents">Accents</string>
+    <string name="words">Words</string>
+    <string name="scanner">Scanner</string>
+    <string name="chat">Chat</string>
+    <string name="ask_ai">Ask AI</string>
+    <string name="speak">Speak</string>
+    <string name="stop">Stop</string>
+    <string name="dark_mode">Dark Mode</string>
+    <string name="light_mode">Light Mode</string>
+</resources>
